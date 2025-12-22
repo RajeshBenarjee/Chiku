@@ -3,7 +3,7 @@
 
 ---
 
-## 1. Title and Subtitle (One-liner)
+## 1. Title
 
 **Hand Cricket Bot** is an AI-based hand gesture recognition system that enables users to play the classic hand cricket game interactively using computer vision and deep learning.
 
@@ -22,7 +22,7 @@ Currently developed as **Phase I**, the focus is on building a **reliable real-t
 ---
 
 ## 3. System Flow Diagram (Visual)
-[Hand Cricket System Flow](hand_cricket_flowchart.png)
+![Hand Cricket System Flow](hand_cricket_flowchart.png)
 
 ---
 
