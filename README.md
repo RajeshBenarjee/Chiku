@@ -1,5 +1,7 @@
-# 🏏 Hand Cricket Bot  
+# 🏏 Chiku
 ### An AI-powered virtual companion for nostalgic hand cricket gameplay
+> **Project Codename:** *Chiku* — inspired by the nickname of Indian cricketer Virat Kohli, symbolizing energy, agility, and passion for the game.
+
 
 ---
 
